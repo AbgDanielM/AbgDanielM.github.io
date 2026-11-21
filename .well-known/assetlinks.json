@@ -11,5 +11,17 @@
         "3C:C5:2F:B1:84:33:24:F0:90:54:2F:C2:C2:E7:15:18:FD:57:43:CE:92:42:2C:6B:9E:30:56:66:D5:EA:FB:7A"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "cl.aymaradan.examendegrado",
+      "sha256_cert_fingerprints": [
+        "96:6D:82:72:5B:C4:7A:22:BB:A6:F7:DE:82:7F:AC:0B:EE:83:57:9C:AD:79:07:5C:C0:B1:66:11:48:C6:1F:2B"
+      ]
+    }
   }
 ]
